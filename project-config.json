@@ -1,0 +1,13 @@
+{
+    "name": "Cube3dDoubleBuffer",
+    "description": "Project Cube3dDoubleBuffer",
+    "toolkit": "oscar64",
+    "sources": [
+        "cube3d.c"
+    ],
+    "build": "debug",
+    "definitions": [],
+    "includes": [],
+    "args": [],
+    "compiler": ""
+}
